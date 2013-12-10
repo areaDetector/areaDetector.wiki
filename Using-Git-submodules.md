@@ -228,16 +228,16 @@ git add ADCore
 cd ADBinaries
 git checkout v2.2
 cd ..
-git add ADCore
+git add ADBinaries
 cd ADProsilica
 git checkout v3.3
 cd ..
-git add ADCore
+git add ADProsilica
 git commit -m "Updated submodule dependencies to released versions v1.1, v2.2, v3.3"
 git push origin
 ```
 
-If another developer then want to use the tagged versions of dependencies in his local clone, he just need to do:
+If another developer then want to use the tagged versions of dependencies in his local clone, he just needs to do:
 ```
 git pull origin
 git submodule update
