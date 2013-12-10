@@ -243,3 +243,8 @@ git pull origin
 git submodule update
 ```
 
+## References
+The following links are useful reading for understanding git submodules:
+* [git-submodule manual](http://git-scm.com/docs/git-submodule)
+* [kernel.org Git submodule tutorial](https://git.wiki.kernel.org/index.php/GitSubmoduleTutorial)
+
