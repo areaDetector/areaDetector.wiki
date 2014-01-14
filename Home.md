@@ -3,7 +3,9 @@ Welcome to the areaDetector github wiki where we keep organisation information r
 ### Meetings
 Regular meetings are organised as google hangouts through the [EPICS areaDetector working group](https://plus.google.com/communities/112568616282475213751) google+ community.
 
-[[December 2013 meeting]]
+[[December 2013 meeting at NSLS-II, BNL|December 2013 meeting]]
+
+[[December 2013 meeting VC]]
 
 ### Workflows
 
