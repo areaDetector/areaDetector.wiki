@@ -2,9 +2,9 @@ Agenda
 ------
 * Previous actions
 * Next AD release 2-0 (Mark)
-** Releases of individual camera systems vs. full global release of everything?
+ * Releases of individual camera systems vs. full global release of everything?
 * EPICS V4 NTNDArray type design. 
-** David prepared a document which has been up for discussion in the EPICS V4 working group and this working group. Status on this.
+ * David prepared a document which has been up for discussion in the EPICS V4 working group and this working group. Status on this.
 * Organising the next meeting.
 * AOB
 
