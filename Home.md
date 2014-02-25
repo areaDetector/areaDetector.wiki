@@ -13,7 +13,6 @@ Regular meetings are organised as google hangouts through the [EPICS areaDetecto
 
 [[Using Git submodules]]
 
-Simon has started the workflow documentation here: [AreaDetector Git Workflows](https://docs.google.com/document/d/14b3ydAUG41N0rOVp7oQU3Fb-ACf0f8pqIa53ZWEtUaw/edit?usp=sharing) 
 [[areaDetector Git Workflows]]
 
 ### Development notes
