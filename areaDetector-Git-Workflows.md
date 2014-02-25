@@ -15,13 +15,79 @@ The Feature Branch Workflow is described in detail at https://www.atlassian.com/
 
 It is encourage to use pull requests (to another Maintainer) to discuss changes before they are merged to the master branch. However, this is not mandatory but regarded as best practice to keep up code quality of the project.
 
-Prerequisites: All maintainers have to be configured in https://github.com/areadetector/teams as member of the Developer team.
+**Prerequisites**: All maintainers have to be configured in https://github.com/areadetector/teams as member of the Developer team. The Developer team has to have at least Push,Pull rights to all the AreaDetector git repositories.
+
+**Example**
+
+Clone the repository you want to work with: `git clone https://github.com/areadetector/<repository>.git`
+
+Create new feature branch: `git checkout -b myfeaturebranch`
+(this will create a new branch and immediately switch to it)
+
+Implement the feature on the branch
+```
+...
+<do something>
+...
+git commit -a -m "Your comment"
+```
+
+Push the branch to the central repository: `git push origin myfeaturebranch`
+
+**Option 1 - Immediate Merge**
+
+After testing merge branch to master:
+```
+git checkout master
+git merge myfeaturebranch
+```
+Push merge to central repository: `git push origin master`
+
+**Option 2 - Pull Request**
+
+Push the branch to the central repository: `git push origin myfeaturebranch`
+
+Switch to the https://github.com  webpage of the repository.
+* Select the branches tab
+* Click on compare and create new pull request
+* The pull request should now be picked up, reviewed and merged by another Maintainer
+
 
 
 Contributors - Forking Workflow
 -------------------------------
+The Forking Workflow is described in detail at https://www.atlassian.com/git/workflows#!workflow-forking . Whenever a contributor want to submit a feature/patch she has to fork the repository and push her changes there. Once the changes are pushed on her github fork, she has to  issue a pull request.
+
+This request will be reviewed and merged by any of the Maintainers of the AreaDetector project.
+
+Note: The forked repository will reside in the contributor's github.com "private" repository place, therefore the AreaDetector place will not be cluttered.
+
+**Prerequisites**:
+Contributors have Pull rights to the AreaDetector git repositories. This is standard setting for public repositories in github.com, therefore no contributor has to be configured in the project.
+
+**Example**
+
+On http://github.com/areaDetector go to the repository you want to contribute to. Click on the upper left fork button of the repository.
+
+After forking the repository (to your private space), clone the forked repository commit your changes and push the changes to the forked repository.
+
+```
+git clone https://github.com/<yourUserName>/areaDetector.git
+...
+<do something>
+...
+git commit -a -m "Your comment"
+git push origin master
+```
+
+After pushing your changes to the forked (central) repository create a pull request. Therefore go the github.com page of your forked repository, click on Pull-Requests on the left hand side and click on the green "New pull" request button.
+
+Select the relevant commits for the pull request, add a comment and and create the request by clicking the green Send pull request button.
 
 
+The pull request can now be reviewed, handled and merged by one of the Maintainers of the areaDetector project.
+
+You will receive a confirmation once the pull request is merged.
 
 
 Notes
