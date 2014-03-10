@@ -4,10 +4,13 @@ Inside the top-level repository a submodule is simply a link to a repository at 
 
 This page describe how the submodule can be used in the areaDetector top-level repository.
 
-## Creating the submodules
+Creating the submodules
+=======================
+
 Creation of a submodule is very simple. The top-level repository simply need to be made aware of the submodule repository. The following commands added the ADCore repository as a submodule. This work was done on the submodules branch to avoid disturbing any work on the master branch:
 
-```up45@pc0009 ~/v/a/areaDetector (master)> git checkout submodules 
+```
+up45@pc0009 ~/v/a/areaDetector (master)> git checkout submodules 
 Switched to branch 'submodules'
 
 up45@pc0009 ~/v/a/areaDetector (submodules)> git submodule add git@github.com:areaDetector/ADCore.git ADCore
@@ -63,7 +66,9 @@ To git@github.com:areaDetector/areaDetector.git
 
 ```
 
-## Cloning top-level repo with all dependencies
+Cloning top-level repo with all dependencies
+============================================
+
 Now that the submodules have been added - and pushed up to the github origin - it is easy to clone the the repository and get all of the dependencies at exactly the revision they have been defined at in the top-level repository, regardless of whether the submodules own master branch has moved on.
 
 ```
@@ -125,12 +130,15 @@ ADApp  configure  documentation  iocBoot  iocs  Makefile  Viewers
 ```
 
 
-## Updating the top-level repo dependencies to HEAD
+Updating the top-level repo dependencies to HEAD
+================================================
+
 When developing new features, bugfixes, etc inside the submodules it is important to push the commits up to the github origin *before* updating the submodules revision pointers in the top-level repository. If you update the top-level dependencies to a revision which only exists locally on your system - and then push this to github, then it will not be possible for others to clone the repository as it will reference a submodule dependency which only exists on your disk!
 
 If you want to do development on a submodule, it is possible to do so inside the clone of the top-level repository. Just remember that the submodule is a separate repository and all git commands has to be issued inside the submodule directory.
 
 To begin working it is a good idea to either checkout a branch or start a new one in the particular submodule:
+
 ```
 [up45@pc0009 areaDetector]$ git submodule
  53af7cf6303511e25433ab77724a04ec12037ec3 ADBinaries (53af7cf)
@@ -170,6 +178,7 @@ At this point you can rebuild your top-level module which should drill down and 
 * Finally push the top-level commits up to the origin/github as the very last step.
 
 For example:
+
 ```
 [up45@pc0009 ADCore]$ cd ..
 [up45@pc0009 areaDetector]$ git submodule
@@ -214,7 +223,9 @@ g# On branch submodules
 [up45@pc0009 areaDetector]$ git push origin submodules
 ```
 
-## Pointing to released dependencies
+Pointing to released dependencies
+=================================
+
 The typical way of doing releases in git/github is to create a *tag* on a given revision - typically on the master branch (detailed work-flow is yet to be defined and agreed). If the submodules have all been individually released/tagged then it is simple to point the top-level repository to the tagged revisions.
 
 Say for instance that ADCore is tagged as v1.1, ADBinaries v2.2, ADProsilica v3.3; you can then update the top-level module (areaDetector) to point to the revisions with these version tags:
@@ -243,7 +254,9 @@ git pull origin
 git submodule update
 ```
 
-## References
+References
+==========
+
 The following links are useful reading for understanding git submodules:
 * [git-submodule manual](http://git-scm.com/docs/git-submodule)
 * [kernel.org Git submodule tutorial](https://git.wiki.kernel.org/index.php/GitSubmoduleTutorial)
