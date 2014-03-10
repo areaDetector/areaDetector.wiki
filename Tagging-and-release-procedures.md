@@ -1,6 +1,6 @@
 
 Releasing an individual module
-==============================
+------------------------------
 
 A release of an individual module is done by creating a git tag. This can be done directly on github: https://help.github.com/articles/creating-releases (note that you can attach files to your release - for instance a prebuilt tar or zip file)
 
@@ -16,7 +16,7 @@ When the tag is pushed up to github it will create zip and tar files for downloa
 
 
 Updating top-level areaDetector dependencies
-============================================
+--------------------------------------------
 
 In order for the top-level areaDetector module to pick up the released version of a given driver (example: ADMyDriver), it must have the submodule revision pointer updated to point to the tagged revision:
 
@@ -31,7 +31,7 @@ git push          # when you are certain all is good
 ```
 
 Releasing top-level areaDetector through Github
-===============================================
+-----------------------------------------------
 
 A release of the top-level areaDetector module should only be done once all of the dependencies (submodules) have been released - and their revision pointers updated to point to tagged revisions (i.e. the above steps for each submodule).
 
