@@ -17,6 +17,8 @@ Regular meetings are organised as google hangouts through the [EPICS areaDetecto
 
 [[areaDetector Git Workflows]]
 
+[[Tagging and release procedures]]
+
 ### Development notes
 [[First pass at ADBinaries, ADCore, and ADProsilica]]
 
