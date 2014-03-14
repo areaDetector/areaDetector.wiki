@@ -1,14 +1,13 @@
-
 Releasing an individual module
 ------------------------------
 
 A release of an individual module is done by creating a git tag. This can be done directly on github: https://help.github.com/articles/creating-releases (note that you can attach files to your release - for instance a prebuilt tar or zip file)
 
-A release can also be done in your local clone with the git tag command. First ensure everything is committed (and tested and working etc etc). So for example to make a release 2-0 of firewireDCAM:
+A release can also be done in your local clone with the git tag command (use "annotated" tags with the -a flag). First ensure everything is committed (and tested and working etc etc). So for example to make a release 2-0 of firewireDCAM:
 
 ```
 cd firewireDCAM
-git tag 2-0
+git tag -a -m "Brief release description" 2-0
 git push --tags
 ```
 
