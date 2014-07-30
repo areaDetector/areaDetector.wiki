@@ -5,6 +5,7 @@ Agenda
  * Nick to put the presentations from the BNL meeting in Dec 2013 on the DLS webservers and post links in the areaDetector wiki.
  * Nick and Ulrik to merge all DLS changes together and issue a pull request.
 * Design proposal to better support spectroscopic detectors (Xspress3, XMAP) (Nick)
+* Overlay plugin changes (Matt)
 * HDF5 XML layout feature branch merge status (Ulrik)
 * Version 2-1 (ADCore)
  * Release schedule, new features and missing parts
