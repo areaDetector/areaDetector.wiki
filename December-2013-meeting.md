@@ -1,3 +1,7 @@
+## Links to talks
+
+http://controls.diamond.ac.uk/downloads/other/files/areaDetectorDecember2013/
+
 ## Decisions
 * Form areaDetector working group
   * Regular meetings:
