@@ -7,10 +7,23 @@ Monday 27th October
 
 9:00 Welcome
 
+9:30 Presentations 
+ * Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
+
+12:00 Lunch
+
+13:00 Presentations
+ * Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
 
 
 Tuesday 28th October
 --------------------
+
+9:00 Coffee
+
+9:15 Discussions on presentations and proposals
+
+12:00 Lunch
 
 19:00: Dining out
 
@@ -19,4 +32,27 @@ Tuesday 28th October
 Wednesday 29th October
 ----------------------
 
+9:00 Coffee
 
+9:15 Summary of discussions and proposals
+ * Identifying work packages and 
+
+12:00 Lunch
+
+13:00 Agreeing next immediate plans
+
+
+List of presentation topics
+----------------------------
+
+The following lists the presentation topics and presenters (where known). As the list fills up we will assign the time slots in the agenda. The list is in random order for the moment.
+
+* ADCs in areaDetector (Tom Cobb)
+* gstreamer (Tom Cobb)
+* Spectroscopic detector support in areaDetector (Nick Rees / Mark Rivers)
+* Percival and Excalibur parallel detector use-cases (Ulrik Pedersen)
+* HDF5 file writer (Ulrik Pedersen)
+* EPICS V4 NTNDArray and integration in areaDetector (Dave Hickin)
+* areaDetector and python (who?)
+* Zero copy and shared vectors (Michael Davidsaver)
+* areaDetector service at NSLS-II (Michael Davidsaver)
