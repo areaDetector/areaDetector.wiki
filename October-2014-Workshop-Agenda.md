@@ -56,3 +56,4 @@ The following lists the presentation topics and presenters (where known). As the
 * areaDetector and python (who?)
 * Zero copy and shared vectors (Michael Davidsaver)
 * areaDetector service at NSLS-II (Michael Davidsaver)
+* Driver API design (Jon Thompson)
