@@ -5,41 +5,66 @@ When: **27-29 October 2014**
 Monday 27th October
 -------------------
 
-9:00 Welcome
+**9:00 Welcome**
 
-9:30 Presentations 
- * Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
+**9:30 Presentations**
 
-12:00 Lunch
+Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
 
-13:00 Presentations
- * Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
+* areaDetector future development (Mark Rivers)
+* ADCs in areaDetector (Tom Cobb)
+* Spectroscopic detector support in areaDetector (Nick Rees / Mark Rivers)
+* areaDetector and python (who?)
+
+**12:00 Lunch**
+
+**13:00 Presentations**
+
+Individual presentations to be 20-30 minute slots with plenty of time between to have discussions and questions for the presenters.
+
+* gstreamer (Tom Cobb)
+* areaDetector service at NSLS-II (Michael Davidsaver)
+* EPICS V4 NTNDArray and integration in areaDetector (Dave Hickin)
+
+**15:00 Coffee break**
+
+* Percival and Excalibur parallel detector use-cases (Ulrik Pedersen)
 
 
 Tuesday 28th October
 --------------------
 
-9:00 Coffee
+**9:00 Coffee**
 
-9:15 Discussions on presentations and proposals
+**9:15 Presentations**
 
-12:00 Lunch
+* Zero copy and shared vectors (Michael Davidsaver)
+* Driver API design (Jon Thompson)
+* File writer API (Ulrik Pedersen)
 
-19:00: Dining out
+**Discussions on presentations and proposals**
 
+**12:00 Lunch**
 
+**13:00 Discussions on presentations and proposals**
+
+**15:00 Coffee break**
+
+**Discussions on presentations and proposals**
+
+**19:00: Dining out**
 
 Wednesday 29th October
 ----------------------
 
-9:00 Coffee
+**9:00 Coffee**
 
-9:15 Summary of discussions and proposals
- * Identifying work packages and 
+**9:15 Summary of discussions and proposals**
+Identifying work packages 
 
-12:00 Lunch
+**12:00 Lunch**
 
-13:00 Agreeing next immediate plans
+**13:00 Agreeing next immediate plans**
 
 
 List of presentation topics
@@ -47,13 +72,13 @@ List of presentation topics
 
 The following lists the presentation topics and presenters (where known). As the list fills up we will assign the time slots in the agenda. The list is in random order for the moment.
 
+* areaDetector future development (Mark Rivers)
 * ADCs in areaDetector (Tom Cobb)
-* gstreamer (Tom Cobb)
 * Spectroscopic detector support in areaDetector (Nick Rees / Mark Rivers)
+* gstreamer (Tom Cobb)
+* areaDetector service at NSLS-II (Michael Davidsaver)
 * Percival and Excalibur parallel detector use-cases (Ulrik Pedersen)
-* HDF5 file writer (Ulrik Pedersen)
-* EPICS V4 NTNDArray and integration in areaDetector (Dave Hickin)
+* File writer (Ulrik Pedersen)
 * areaDetector and python (who?)
 * Zero copy and shared vectors (Michael Davidsaver)
-* areaDetector service at NSLS-II (Michael Davidsaver)
 * Driver API design (Jon Thompson)
