@@ -60,7 +60,8 @@ Wednesday 29th October
 **9:00 Coffee**
 
 **9:15 Summary of discussions and proposals**
-Identifying work packages 
+
+Identifying work packages. Volunteering for tasks.
 
 **12:00 Lunch**
 
