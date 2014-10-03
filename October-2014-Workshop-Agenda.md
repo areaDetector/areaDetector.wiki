@@ -67,7 +67,6 @@ Identifying work packages. Volunteering for tasks.
 
 **13:00 Agreeing next immediate plans**
 
-
 List of presentation topics
 ----------------------------
 
@@ -83,3 +82,14 @@ The following lists the presentation topics and presenters (where known). As the
 * areaDetector and python (who?)
 * Zero copy and shared vectors (Michael Davidsaver)
 * Driver API design (Jon Thompson)
+
+Presenters please note:
+------------------------
+
+If you have an abstract of a couple of lines, it would be useful to attach to the agenda, so the participants will have a chance to prepare an opinion on the topic. Please do send this information to Ulrik.
+
+When preparing your presentation, please consider: 
+ * The audience is going to be a group of 10-15 developers from different sites; all reasonably familiar with areaDetector and its APIs. 
+ * The presentation time-slots are relatively short 20-30 minutes - and followed by a slot for discussions of a similar length. 
+ * The intention is for all to present ideas and proposals for areaDetector developments and improvements.
+
