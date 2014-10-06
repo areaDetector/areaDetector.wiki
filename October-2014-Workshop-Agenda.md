@@ -93,3 +93,24 @@ When preparing your presentation, please consider:
  * The presentation time-slots are relatively short 20-30 minutes - and followed by a slot for discussions of a similar length. 
  * The intention is for all to present ideas and proposals for areaDetector developments and improvements.
 
+Attendees
+---------
+
+* Mark Rivers (APS)
+* Marty Kraimer (NSLS-II)
+* Michael Davidsaver (NSLS-II)
+* Nick Rees (Diamond Controls)
+* Jon Thompson (Diamond Controls)
+* Tom Cobb (Diamond Controls)
+* David Hickin (Diamond Controls)
+* Rob Walton (Diamond Data Acquisition)
+* Nicoletta de Maio (Diamond Controls)
+* Giles Knap (Diamond Controls)
+* Arvinder Palaha (Diamond Controls)
+* Ulrik Pedersen (Diamond Controls)
+
+Via Google Hangout
+^^^^^^^^^^^^^^^^^^
+* Matt Pearson (ORNL)
+* Arthur Glowacki (APS)
+* Nicholas Schwartz (APS)
