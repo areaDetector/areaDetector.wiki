@@ -109,8 +109,8 @@ Attendees
 * Arvinder Palaha (Diamond Controls)
 * Ulrik Pedersen (Diamond Controls)
 
-Via Google Hangout
-^^^^^^^^^^^^^^^^^^
+**Via Google Hangout**
+
 * Matt Pearson (ORNL)
 * Arthur Glowacki (APS)
 * Nicholas Schwartz (APS)
