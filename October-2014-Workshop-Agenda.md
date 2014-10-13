@@ -104,7 +104,7 @@ Attendees
 * Tom Cobb (Diamond Controls)
 * David Hickin (Diamond Controls)
 * Rob Walton (Diamond Data Acquisition)
-* Nicoletta de Maio (Diamond Controls)
+* Adam Bark (Diamond Controls)
 * Giles Knap (Diamond Controls)
 * Arvinder Palaha (Diamond Controls)
 * Ulrik Pedersen (Diamond Controls)
