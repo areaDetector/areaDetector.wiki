@@ -9,7 +9,9 @@ Agenda
 
 **Discussion**
 * AreaDetector release 2-1
+* New feature: reset parameter for plugins (Matt)
 * Workshop 27th to 29th October at Diamond
+* AOB
 
 Minutes
 -------
