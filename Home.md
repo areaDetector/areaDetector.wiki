@@ -21,6 +21,8 @@ Regular meetings are organised as google hangouts through the [EPICS areaDetecto
 
 [[September 2014 meeting VC]]
 
+[[October 2014 meeting VC]]
+
 ### Workflows
 
 [[Using Git submodules]]
