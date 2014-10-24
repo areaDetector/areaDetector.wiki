@@ -108,6 +108,8 @@ Attendees
 * Giles Knap (Diamond Controls)
 * Arvinder Palaha (Diamond Controls)
 * Ulrik Pedersen (Diamond Controls)
+* Adam Stephen (CCFE)
+* Dave Kinna (CCFE)
 
 **Via Google Hangout**
 
