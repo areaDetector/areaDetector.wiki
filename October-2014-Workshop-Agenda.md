@@ -46,7 +46,7 @@ Tuesday 28th October
 
 **12:00 Lunch**
 
-**13:00 Discussions on presentations and proposals**
+**14:00 Discussions on presentations and proposals**
 
 **15:00 Coffee break**
 
