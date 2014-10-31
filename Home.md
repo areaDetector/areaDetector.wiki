@@ -23,7 +23,13 @@ Regular meetings are organised as google hangouts through the [EPICS areaDetecto
 
 [[October 2014 meeting VC]]
 
-[[October 2014 Workshop Agenda]]
+**October 2014 Workshop**
+
+This workshop was held at Diamond Light Source on 27th to 29th October 2014.
+
+[[October 2014 Workshop Agenda]] - List of presentations, topics and attendees.
+
+[[October 2014 Workshop Summary]] - Notes, decisions, tasks and links to presentations
 
 ### Workflows
 
