@@ -3,7 +3,30 @@ The workshop agenda: [[October 2014 Workshop Agenda]]
 
 ## Tasks ##
 
-
+* **(Dave Hickin)** make adpvaccess work on windows (this has to finish first before above two can start: resource requirement!)
+* **(Tom Cobb)** put iocbuilder on github to allow others (NSLS-II/Michael Davidsaver) to investigate if it can be adopted elsewhere.
+* Asyn Client without IOC
+ * **(Mark Rivers)** to push his demo to github branch
+ * Make proper destructors in asynManager. Note: that there was some discussion about whether this is even possible...
+* Python Bindings
+ * **(Tom Cobb / Adam Bark)** adPython should be put on github.
+ * **(Ulrik Pedersen)** investigate feasibility of python bindings for "stand-alone" instantiation of AD drivers and plugins.
+* **(Tom Cobb)** Propose a gStreamer areaDetector integration plugin
+* File Writer Changes
+ * **(Ulrik Pedersen)** Remove the file reader stubs from the class as no-one uses it and it is not the right place to implement readers.
+ * **(Jon Thompson)** to demo how mix-in class can be designed into class hierarchy
+ * **(DLS)** check DLS don't have any local  changes on pilatus driver
+* PCO camera driver
+ * **(Jon Thompson)** Publish the DLS implementation to github
+* ADC drivers
+ * **(Tom Cobb and Adam Bark)** propose (and prototype?) an ADC base class.
+* **(Nick Rees, Mark Rivers)** Spectroscopic Detector Support
+ * proposal for a design of spectroscopic detector support
+ * spectroscopic base class 
+ * (ROI) processing plugin
+* **(Jon Thompson)** AreaDetector driver pattern
+ * Add the locktaker functionality
+ * Add the NDArrayRef functionality
 
 ## Roadmap ##
 What to do for the upcoming releases
@@ -21,3 +44,4 @@ What to do for the upcoming releases
 
 ## Decisions ##
 
+Release number syntax: ADCore, drivers and plugins in individual repositories to maintain their individual release number scheme. AreaDetector as a package (the areaDetector repository) to have a release numbering syntax, based on date of release: **yyyy.mm.dd**
