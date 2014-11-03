@@ -41,8 +41,8 @@ What to do for the upcoming releases
  * **(ADCore release 4)** task: change the ad ndarray to conform to vv4 ndarray, implementing ntndarray
  * **(ADCore release 4)** 2nd stage task: prototype/implement code to see how replacing AD pointer queues with a v4 server/monitor. Let Dave prototype first version, to see how buffering/queueing works
 
-
-
 ## Decisions ##
 
-Release number syntax: ADCore, drivers and plugins in individual repositories to maintain their individual release number scheme. AreaDetector as a package (the areaDetector repository) to have a release numbering syntax, based on date of release: **yyyy.mm.dd**
+**Release number syntax:** ADCore, drivers and plugins in individual repositories to maintain their individual release number scheme. AreaDetector as a package (the areaDetector repository) to have a release numbering syntax, based on date of release: **yyyy.mm.dd**
+
+**Next meeting** There is a proposal to meet again at the spring 2015 EPICS meeting (April?) which is likely to also be attended by members of the V4 development teams.
