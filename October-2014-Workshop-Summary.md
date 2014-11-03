@@ -1,5 +1,6 @@
 The workshop agenda: [[October 2014 Workshop Agenda]]
 
+Presentations can be downloaded from here: http://controls.diamond.ac.uk/downloads/other/files/areaDetectorOctober2014/
 
 ## Tasks ##
 
