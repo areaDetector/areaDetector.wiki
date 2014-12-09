@@ -31,6 +31,8 @@ This workshop was held at Diamond Light Source on 27th to 29th October 2014.
 
 [[October 2014 Workshop Summary]] - Notes, decisions, tasks and links to presentations
 
+[[December 2014 meeting VC]]
+
 ### Workflows
 
 [[Using Git submodules]]
