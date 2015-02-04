@@ -17,21 +17,21 @@ Agenda
 
 **Minutes**
 * Nicks changes merged in master.
-** Some work to be done to add the PVs to the medm screens. ACTION: Mark
+ * Some work to be done to add the PVs to the medm screens. ACTION: Mark
 * Edmund updated pull request #45 with html docs
-** Some work to be done to add this buffer plugin to the simdetector.
+ * Some work to be done to add this buffer plugin to the simdetector.
 * Pull Request regarding bitsPerPixel and TSE fields.
-** Feedback provided on the pull request.
-** Action is with the Bruce to update the bitsPerPixel feature on the existing Pull Request - or issue another PR.
+ * Feedback and some discussion happened on the pull request. A summary is at the end. We are not waiting for this in the 2.2 release.
+ * Action is with the Bruce to update the bitsPerPixel feature on the existing Pull Request - or issue another PR.
 
 * HDF5 libs updated in ADBinaries: Mark to check out the Pull Request and evaluate. Arthur has a newer compiler to test with (MSVS2013)
 * ADCore 2.2 release 
-** DLS tags in templates (still todo). Ulrik to discuss with Tom Cobb.
-** Missing a few release notes: circular buffer. ACTION: Mark
-** Dependency on releasing asyn 4-26. ACTION: Mark
-** Expect around 2 weeks before release (mid. Feb).
-** Andrew Johnson mentioned that plugins had optimizations switched off. ACTION: Mark to investigate this.
+ * DLS tags in templates (still todo). Ulrik to discuss with Tom Cobb.
+ * Missing a few release notes: circular buffer. ACTION: Mark
+ * Dependency on releasing asyn 4-26. ACTION: Mark
+ * Expect around 2 weeks before release (mid. Feb).
+ * Andrew Johnson mentioned that plugins had optimizations switched off. ACTION: Mark to investigate this.
 * AOB
-** A strange issue has been issued: https://github.com/areaDetector/ADAndor/issues/2 ACTION: Ulrik to forward this on to his colleagues who work with Andor on Linux.
-** Dave was at the V4 meeting where they discussed areaDetector, V4 and CSS. There is a new Widget for CSS which will display a V4 NTNDArray.
+ * A strange issue has been issued: https://github.com/areaDetector/ADAndor/issues/2 ACTION: Ulrik to forward this on to his colleagues who work with Andor on Linux.
+ * Dave was at the V4 meeting where they discussed areaDetector, V4 and CSS. There is a new Widget for CSS which will display a V4 NTNDArray.
 
