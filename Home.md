@@ -46,3 +46,4 @@ This workshop was held at Diamond Light Source on 27th to 29th October 2014.
 ### Development notes
 [[First pass at ADBinaries, ADCore, and ADProsilica]]
 
+[[Considerations for adopting an EPICS V4 plugin]]
