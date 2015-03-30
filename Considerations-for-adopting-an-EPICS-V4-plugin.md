@@ -39,8 +39,7 @@ as discussed on various occasions. We accept that in some cases they may not be
 valid or technically feasible, but this may simply be due to our inexperience
 in using the EPICS V4 libraries.
 
-build system related and in aid of developers
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### build system related (and to help areaDetector maintainers)
 
 An EPICS V4 plugin should:
 
@@ -56,8 +55,7 @@ An EPICS V4 plugin should:
  * Linux 32/64, Darwin, Windows 32/64, VxWorks(?)
  * If this is not possible then the build-system must prevent attempts to build on non-supported platforms.
 
-In terms of features
-^^^^^^^^^^^^^^^^^^^^^
+### In terms of features
 
 An EPICS V4 plugins should:
 
