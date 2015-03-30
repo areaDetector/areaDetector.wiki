@@ -39,7 +39,10 @@ as discussed on various occasions. We accept that in some cases they may not be
 valid or technically feasible, but this may simply be due to our inexperience
 in using the EPICS V4 libraries.
 
-An EPICS V4 plugins should (build system related and in aid of developers):
+build system related and in aid of developers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+An EPICS V4 plugin should:
 
 * support building into ADCore.
 * include suitable documentation in the areaDetector conventional form:
@@ -53,13 +56,18 @@ An EPICS V4 plugins should (build system related and in aid of developers):
  * Linux 32/64, Darwin, Windows 32/64, VxWorks(?)
  * If this is not possible then the build-system must prevent attempts to build on non-supported platforms.
 
-An EPICS V4 plugins should (features):
+In terms of features
+^^^^^^^^^^^^^^^^^^^^^
+
+An EPICS V4 plugins should:
+
 * use the appropriate normative type NTNDArray
  * convert incoming NDArrays to this type
  * ideally implemented in a de-coupled fashion so that other plugins could potentially be extended to convert to and use (and publish?) NTNDArrays
-* transfer data including the list of NTAttributes which are attached to NDArrays
+* transfer all NDArray data including the list of NTAttributes which are attached to NDArrays
 * support detection of dropped frames (for example by using blocking transfer calls and using the areaDetector mechanism for measuring overflow of the plugin input queue)
 * minimise copy of payload data (ideally zero-copy if at all possible)
 * perform efficiently: ideally be able to saturate a 10gbps Ethernet link on a modern server (i.e. not CPU bound)
+* include a "V4 ADDriver" which can act as a receiver or monitor of an NTNDArray V4 PV and convert it into a stream of NDArrays to be passed into an areaDetector chain of plugins
 
 A nice-to-have but not (yet) required feature is for the transfer mechanism to support on-the-fly compression (as usual with external deps to be enabled/disabled at build time).
