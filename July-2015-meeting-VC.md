@@ -3,7 +3,7 @@ Agenda
 
 **Previous actions**
 * DLS to get permission to re-publish PCO DLLs or remove them from repo. **DONE:** Jon removed the DLLs.
-* Ulrik to merge unittest framework into ADCore on the "unittest-framework" branch.
+* Ulrik to merge unittest framework into ADCore on the "unittest-framework" branch. **DONE**
 * Ulrik and Mark to discuss V4 plugin further and announce a decision ASAP. **DONE:** We will continue with the NSLS-II solution from Bruno.
 
 
