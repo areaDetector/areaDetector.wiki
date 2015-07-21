@@ -23,6 +23,10 @@ Agenda
 * When starting work to do a new release we by convention hold back from merging new features into master  until the release is complete (basically from when Mark says 'stop'). This period can sometimes last for a long time as the release preparations often require input from several people and possibly weeding out a few bugs on the way too (mostly build issues I think).
 * Proposal: start the release preparation on a branch, named by the release it's targeting (like "R2-3" or "release_2-3"). Then regular development work can continue on "master" without interfering with the release prep. When the release branch is good and ready, the release is made by tagging the HEAD of this branch. Finally the tagged release branch is merged back into master.
 
+**Xspress3 Developments** (DLS: Nick Rees; APS: Matt Newville and Matthew Moore)
+* A tech-talk thread on xspress3 is growing in complexity and Nick has requested to discuss this briefly in this meeting: http://www.aps.anl.gov/epics/tech-talk/2015/msg01262.php
+
+
 Minutes
 -------
 Participants:
