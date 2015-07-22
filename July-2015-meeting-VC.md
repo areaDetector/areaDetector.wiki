@@ -17,7 +17,7 @@ Agenda
 * Supporting a couple of new camserver commands. Has anyone used/implemented these?
  * Some detectors have an ultra-high-gain mode.
  * Some of the later, fast Pilatus detectors also have an ROI mode (setroi command).
- * Issue with new camserver commands: it is not possible to query camserver to see whether a certain (new) command exist or not. Also certain commands (like setroi) is not bound to a specific version of camserver - but rather to a specific model of detector rather than a specific version of camserver...
+ * Issue with new camserver commands: it is not possible to query camserver to see whether a certain (new) command exist or not. Also certain commands (like setroi) is not bound to a specific version of camserver - but rather to a specific model of detector...
 
 **Proposed Workflow change for preparing a new release (DLS: Ulrik)**
 * When starting work to do a new release we by convention hold back from merging new features into master  until the release is complete (basically from when Mark says 'stop'). This period can sometimes last for a long time as the release preparations often require input from several people and possibly weeding out a few bugs on the way too (mostly build issues I think).
