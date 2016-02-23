@@ -89,6 +89,33 @@ The pull request can now be reviewed, handled and merged by one of the Maintaine
 
 You will receive a confirmation once the pull request is merged.
 
+Contributors - Forking Workflow with feature branches
+-------------------------------
+If you have multiple patches to submit, you may find it works better to organize each
+feature or patch on it's own feature branch and submit them as independent pull requests.
+That way each one can be accepted or rejected on it's own merits whether or not the
+other pull requests are also accepted.
+
+**Example of a forking workflow w/ feature branch using a patch file**
+
+1. Make sure your master branch is uptodate
+git pull origin master
+2. Switch workspace to master prior to creating each new feature staging branch!
+git checkout master
+3. Create feature staging branch
+git checkout -b feature-name
+4. Apply patch (or make changes to files directly)
+patch --strip 0 -i path_to_patch_file
+5. Use git diff and git status to make sure all is well
+5a. Be sure to expand all tabs in any changed lines
+6. Commit changes to local git repo
+git commit -a -m "What this patch does"
+7. Push back to orgin on github
+git push -u origin feature-name
+8. Go to github and submit pull request(s) to developer's fork
+
+This has the advantage of keeping each proposed change on it's own branch
+where it can be tweaked or discarded as needed w/o impacting the master branch.
 
 Notes
 =====
