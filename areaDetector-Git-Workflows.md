@@ -98,20 +98,20 @@ other pull requests are also accepted.
 
 **Example of a forking workflow w/ feature branch using a patch file**
 
-1. Make sure your master branch is uptodate
-git pull origin master
-2. Switch workspace to master prior to creating each new feature staging branch!
-git checkout master
-3. Create feature staging branch
-git checkout -b feature-name
-4. Apply patch (or make changes to files directly)
-patch --strip 0 -i path_to_patch_file
-5. Use git diff and git status to make sure all is well
-5a. Be sure to expand all tabs in any changed lines
-6. Commit changes to local git repo
-git commit -a -m "What this patch does"
-7. Push back to orgin on github
-git push -u origin feature-name
+1. Make sure your master branch is uptodate  
+    _git pull origin master_
+2. Switch workspace to master prior to creating each new feature staging branch!  
+    _git checkout master_
+3. Create feature staging branch  
+    _git checkout -b feature-name_
+4. Apply patch (or make changes to files directly)  
+    _patch --strip 0 -i path_to_patch_file_
+5. Use git diff and git status to make sure all is well  
+    Be sure to expand all tabs in any changed lines
+6. Commit changes to local git repo  
+    _git commit -a -m "What this patch does"_
+7. Push back to origin on github  
+    _git push -u origin feature-name_
 8. Go to github and submit pull request(s) to developer's fork
 
 This has the advantage of keeping each proposed change on it's own branch
