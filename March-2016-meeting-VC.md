@@ -7,12 +7,30 @@ Minutes and discussions are noted in _italics_
 * APS: 
 * ORNL: 
 * DLS: 
-* NSLS-II: 
+* NSLS-II: apologies: Bruno Martins can't make it but has sent a report.
 
 **Previous Actions:**
 
 * Bruno to transfer the ADEiger detector driver into the areaDetector organisation on github. Then we will review before adding it to the top-level areaDetector module.
+ * _Bruno reports:_
+
+> ADEiger is ready to be merged, in my opinion. Notable missing are screens for EDM and MEDM, since there is no demand for them at NSLS-II. Zachary Brown from CHESS has been using the driver and created an .adl file that he promised to polish and send me soon. Dectris just released a new firmware version with new features that my scientists certainly will want, so I believe I will soon release a new version of the driver. Therefore, should we merge what I got now or wait for the .adl and the new version? I am fine with either.
+
 * Bruno to take a look and draft a proposal design on how to replace the storage part of NDArrays with NTNDArrays
+ * _Ongoing. Report from Bruno:_
+
+> I wrote a (very simple and incomplete) new NDArray (which I'll call NDArray2 now for simplicity) implementation so I could test some ideas. It has an underlying NTNDArray and an interface as close as possible to the current NDArray. I looked at how current code interact with NDArray and have some thoughts:
+>
+> * NT* structures are cumbersome to work with directly, so I think wrappers around them are also needed (like NDDimension2 and NDAttribute2).
+>
+> * Users of NDArray access its members directly, like pArray->pData. Maybe it is better to have methods, like getData(). This kind of change will cause a lot of breakage, though, but are necessary to avoid using NT* structures directly.
+>
+> * In the last case what exactly should be returned? The underlying NTNDArray or ITS underlying vector (which normally contains a vector allocated by new[] instead of malloc)? Same for, say, the dimensions array. Should it be a vector of NDDimension2?
+>
+> * Use of smart pointers like it is done in v4 code would be very beneficial to areaDetector. However, I am not sure if passing smart pointers as raw pointers in doCallbacksGenericPointer calls would defeat their purpose.
+> 
+> There are many other points/questions, but the fact is that I am very early in this study process. I believe a formal proposal would have to touch on some more general points, like replacing all direct accesses with methods (->pData) and how the NDArray pool should behave. I think this is an interesting thing to do, so I maintain my desire to do it, unless there is urgency in this enterprise. I wish I had more time in the past months.
+
 * Ulrik to remove ADPvAccess
  * _Done_
 * Ulrik to post the ZeroMQ RFC "Collective Code Construction Contract" collaboration workflow document on the wiki and send emails around to ask for reviews/comments.
@@ -20,6 +38,10 @@ Minutes and discussions are noted in _italics_
 **EPICS V4 plugin**
 
 [Pull Request areaDetector/ADCore#138](https://github.com/areaDetector/ADCore/pull/138) is still open with some unchecked points for review. In our last meeting we agreed to aim for the inclusion of this V4 code in ADCore release 2-5 (See AOB from meeting September 2015)
+
+_Bruno reports:_
+
+> Regarding the v4 plugin, as you surely know, Dave seems to have been using it and corrected a few bugs on my repo. Therefore those changes should be pulled into ADCore/v4-plugin before merging. As for the checklist, I believe all of the items can be ticked, except again for EDM and MEDM screens. It's been some time since I used the plugin since my focus has been getting the low level controls for the beamlines working. I will pull/rebase all my changes to be in sync with ADCore master and re-verify all the requirements in the checklist. Of course, it would be great if other people could also check if the requirements are met.
 
 **Adding ADCSimDetector and new Time Series plugin**
 
