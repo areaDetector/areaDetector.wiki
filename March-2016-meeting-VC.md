@@ -65,4 +65,6 @@ DLS would like this to be part of ADCore release 2-5 along with the V4 plugin.
 
 **AOB**
 
+* Github new permission scheme requires opt-in: Github has made a new and more flexible team/member/permission scheme for organizations. In order to allow individuals to transfer repos into areaDetector (for example Brunos ADEiger) we need to opt-in to this scheme. Existing members should retain their current permission levels. Can we go ahead and do this? https://github.com/blog/2020-improved-organization-permissions
+
 
