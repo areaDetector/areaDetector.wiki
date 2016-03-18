@@ -89,7 +89,7 @@ _Discussion on what CA client GUI requirements to impose on contributions to dri
 
 **Open Pull Requests**
 
-[all areaDetector PRs](ttps://github.com/pulls?user=areaDetector)
+Please note that you need to be logged into your github account in your browser session in order for this URL to work: [all areaDetector PRs](https://github.com/pulls?user=areaDetector)
 
 **ACTION:** _Mark & Ulrik to review old Pull Requests - ones that haven't seen any changes for over a year can probably be closed with a polite notice to the original author_
 
