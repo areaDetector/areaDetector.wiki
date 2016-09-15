@@ -10,6 +10,8 @@ Bob Dalesio
 
 ## Agenda:
 
+* Mark Rivers - Update and future plans
+
 * Matt Pearson - ADnED Update  
 ** New plugins: ADnEDMask and ADnEDNormalization. Leave in ADnED or move into ADCore?
 
