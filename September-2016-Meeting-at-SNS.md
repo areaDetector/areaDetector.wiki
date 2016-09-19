@@ -23,7 +23,7 @@ Michael Davidsaver
 * Bruno Martins - Integrating NTNDArray
 ** Agreed that changing to NTNDArray inside ADCore would be very useful (perhaps ADCore 4.0).
 
-* Dehong Zhang - Frame Grabber / EVR
+* Dehong Zhang - Frame Grabber / EVR. PgpCardG3 CameraLink Frame Grabber driver.
 
 * Bruce Hill - ADEdtPvd / ADStream
 
