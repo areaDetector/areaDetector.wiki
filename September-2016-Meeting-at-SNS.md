@@ -19,7 +19,8 @@ Teddy Rendahl
 ** New plugins: ADnEDMask and ADnEDNormalization. Leave in ADnED or move into ADCore?  
 ** ADMask might be useful for removing noisy pixels.  
 
-* Andrew Johnson - pvData processing in areaDetector
+* Andrew Johnson - pvData processing in areaDetector.  
+** Sinisa presented details on using pvData in areaDetector. He proposed minor changes to ADCore (completely backwards compatible) to allow extending NDArray for custom data types. We thought it sounded fine and should be a pull request to ADCore.
 
 * Bruno Martins - Integrating NTNDArray  
 ** Agreed that changing to NTNDArray inside ADCore would be very useful (perhaps ADCore 4.0).
