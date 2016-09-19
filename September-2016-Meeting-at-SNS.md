@@ -23,3 +23,5 @@ Bob Dalesio
 
 * Bruce Hill - ADEdtPvd / ADStream
 
+* Michael Davidsaver - Demo of a new 'warp' plugin for undistort and image viewed at an angle.
+
