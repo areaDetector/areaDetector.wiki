@@ -33,4 +33,4 @@ Teddy Rendahl
 * Michael Davidsaver - Demo of a new NDWarp plugin for undistort and image viewed at an angle.  
 ** Agreed it can be merged into ADCore.
 
-* Teddy Rendahl - PYDM: Python Alternative to EDM
+* Teddy Rendahl - PYDM: Python Alternative to EDM. Demo of an areaDetector video client.
