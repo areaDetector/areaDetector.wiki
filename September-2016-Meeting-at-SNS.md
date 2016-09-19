@@ -7,13 +7,16 @@ Bruno Martins
 Dehong Zhang  
 Bruce Hill  
 Bob Dalesio  
+Michael Davidsaver 
 
 ## Agenda:
 
 * Mark Rivers - Update and future plans
+** Changes to file saving in ADCore 3.0.
 
 * Matt Pearson - ADnED Update  
 ** New plugins: ADnEDMask and ADnEDNormalization. Leave in ADnED or move into ADCore?
+** ADMask might be useful for removing noisy pixels.
 
 * Andrew Johnson - pvData processing in areaDetector
 
