@@ -28,4 +28,5 @@ Michael Davidsaver
 * Bruce Hill - ADEdtPvd / ADStream
 
 * Michael Davidsaver - Demo of a new NDWarp plugin for undistort and image viewed at an angle.
+** Agreed it can be merged into ADCore.
 
