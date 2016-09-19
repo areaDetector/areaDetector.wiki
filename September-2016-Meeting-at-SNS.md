@@ -18,10 +18,11 @@ Bob Dalesio
 * Andrew Johnson - pvData processing in areaDetector
 
 * Bruno Martins - Integrating NTNDArray
+** Agreed that changing to NTNDArray inside ADCore would be very useful (perhaps ADCore 4.0).
 
 * Dehong Zhang - Frame Grabber / EVR
 
 * Bruce Hill - ADEdtPvd / ADStream
 
-* Michael Davidsaver - Demo of a new 'warp' plugin for undistort and image viewed at an angle.
+* Michael Davidsaver - Demo of a new NDWarp plugin for undistort and image viewed at an angle.
 
