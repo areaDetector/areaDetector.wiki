@@ -10,7 +10,7 @@ Bob Dalesio
 Michael Davidsaver  
 Teddy Rendahl
 
-## Agenda:
+## Agenda and Notes:
 
 * Mark Rivers - Update and future plans  
 ** Changes to file saving in ADCore 3.0.
