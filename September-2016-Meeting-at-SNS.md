@@ -8,6 +8,7 @@ Dehong Zhang
 Bruce Hill  
 Bob Dalesio  
 Michael Davidsaver 
+Teddy Rendahl
 
 ## Agenda:
 
@@ -30,3 +31,4 @@ Michael Davidsaver
 * Michael Davidsaver - Demo of a new NDWarp plugin for undistort and image viewed at an angle.
 ** Agreed it can be merged into ADCore.
 
+* Teddy Rendahl - PYDM: Python Alternative to EDM
