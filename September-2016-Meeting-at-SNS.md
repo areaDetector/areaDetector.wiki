@@ -7,7 +7,7 @@ Bruno Martins
 Dehong Zhang  
 Bruce Hill  
 Bob Dalesio  
-Michael Davidsaver 
+Michael Davidsaver  
 Teddy Rendahl
 
 ## Agenda:
