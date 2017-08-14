@@ -45,6 +45,8 @@ This workshop was held at Diamond Light Source on 27th to 29th October 2014.
 
 [[September 2016 Meeting at SNS]]
 
+[[October 2017 Meeting at ITER]]
+
 ### Workflows
 
 [[Using Git submodules]]
