@@ -6,6 +6,18 @@ Who: areaDetector developers. See up to date list of participants [here](https:/
 
 ## Agenda (WIP)
 
+Scheduling to follow the other EPICS meetings going on at the same time:
+
+* 09:00 - 10:30        **First session**
+* 10:30 - 11:00        Morning Break
+* 11:00 - 12:30        **Second session**
+* 12:30 - 13:30        Lunch Break
+* 13:30 - 15:00        **Third session**
+* 15:00 - 15:30        Afternoon Break
+* 15:30 - 17:00        **Fourth session**
+
+## Topics (WIP: to be slotted into the sessions in the agenda)
+
 ### New detectors
  * Eiger
  * ??
