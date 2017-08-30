@@ -8,22 +8,18 @@ Who: areaDetector developers. See up to date list of participants [here](https:/
 
 Scheduling to follow the other EPICS meetings going on at the same time:
 
-* 09:00 - 10:30        **First session**
+* 09:00 - 09:30        **Overview of recent developments  (Mark Rivers)**
+* 09:30 - 10:00        **Reports from Diamond Ulrik Pedersen), NSLS-II (Kaz Gofron)**
+* 10:00 - 10:30        **Reports from PSI (Xiaoqiang Wang), SLAC (Bruce Hill), Australian Synchrotron (William Rambold)**
 * 10:30 - 11:00        Morning Break
-* 11:00 - 12:30        **Second session**
+* 11:00 - 11:20        **areaDetector Roadmap Overview (Mark Rivers)**
+* 11:20 - 12:30        **areaDetector Roadmap Discussion**
 * 12:30 - 13:30        Lunch Break
-* 13:30 - 15:00        **Third session**
+* 13:30 - 14:00        **Using EPICS V4 for Plugin Communication (Bruno Martins, remote from NSLS-II)**
+* 14:00 - 15:00        **Discussion**
 * 15:00 - 15:30        Afternoon Break
-* 15:30 - 17:00        **Fourth session**
-
-## Topics (WIP: to be slotted into the sessions in the agenda)
-
-### New detectors
- * Eiger
- * ??
-
-### New plugins
- * ??
+* 15:30 - 16:00        **Eiger, other new detectors and plugins**
+* 16:00 - 17:00        **Discussion**
 
 ### areaDetector Roadmap
 
