@@ -10,8 +10,8 @@ Scheduling to follow the other EPICS meetings going on at the same time:
 
 * 09:00 - 09:30        **Overview of recent developments  (Mark Rivers)**
 * 09:30 - 10:00        **Reports from Diamond Ulrik Pedersen), NSLS-II (Kaz Gofron)**
-* 10:00 - 10:30        **Reports from PSI (Xiaoqiang Wang), SLAC (Bruce Hill), Australian Synchrotron (William Rambold)**
-* 10:30 - 11:00        Morning Break
+* 10:00 - 10:40        **Reports from PSI (Xiaoqiang Wang, Juraj Krempasky), SLAC (Bruce Hill), Australian Synchrotron (William Rambold)**
+* 10:40 - 11:00        Morning Break
 * 11:00 - 11:20        **areaDetector Roadmap Overview (Mark Rivers)**
 * 11:20 - 12:30        **areaDetector Roadmap Discussion**
 * 12:30 - 13:30        Lunch Break
