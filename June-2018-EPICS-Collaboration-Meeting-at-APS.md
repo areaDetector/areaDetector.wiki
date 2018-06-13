@@ -1,8 +1,8 @@
 Where: **APS, US**
 
-When: **12. June 2018**
+When: **12. June 2018** Satellite meeting at the [EPICS Collaboration Meeting](https://epics.anl.gov/meetings/2018-06/satellites.html)
 
-Who: areaDetector developers & users
+Who: [areaDetector developers & users](https://epics.anl.gov/meetings/2018-06/workshops.html)
 
 ## Agenda
 
