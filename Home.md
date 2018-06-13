@@ -47,6 +47,8 @@ This workshop was held at Diamond Light Source on 27th to 29th October 2014.
 
 [[October 2017 Meeting at ITER]]
 
+[[June 2018 EPICS Collaboration Meeting at APS]]
+
 ### Workflows
 
 [[Using Git submodules]]
